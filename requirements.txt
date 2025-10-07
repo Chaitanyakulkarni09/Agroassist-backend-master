@@ -1,0 +1,11 @@
+pydub
+ultralytics
+pillow
+protobuf
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary   # Postgres driver
+pydantic
+alembic           # (for database migrations)
+python-dotenv     # (to load .env)
